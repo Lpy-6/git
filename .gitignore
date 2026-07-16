@@ -1,0 +1,26 @@
+﻿# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Git internals (repo stored outside sandbox-restricted .git/)
+work/git-repo/
+work/git-data/
